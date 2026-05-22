@@ -354,5 +354,3 @@ code edits.
 | `--hnsw-m` | HNSW graph connectivity parameter. |
 | `--ef-construction` | HNSW construction search breadth. |
 | `--ef-search` | HNSW query search breadth. |
-#   t h i - g i a c - n e w  
- 
