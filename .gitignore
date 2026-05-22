@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+artifacts/**/*.index
+artifacts/**/*.pkl
+artifacts/**/*.json
+*.pyc
+
+# Dataset folders
+VinaFood21/
+Images/

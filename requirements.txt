@@ -1,0 +1,8 @@
+torch>=2.2
+torchvision>=0.17
+transformers>=4.40
+datasets>=2.19
+faiss-cpu>=1.8
+streamlit>=1.35
+Pillow>=10.0
+numpy>=1.24
